@@ -1,0 +1,248 @@
+{
+  "nonverbal": {
+    "person": "george-hojeige",
+    "minutes_analysed": 21.6,
+    "sources": 2,
+    "label": "AI estimate",
+    "disclaimer": "Read from public video, not a test. Use it as a hypothesis.",
+    "metrics": [
+      {
+        "id": "gesture_rate_per_min",
+        "value": 17.17,
+        "range": [
+          8.392,
+          28.481
+        ],
+        "turns_used": 41,
+        "evidence": [
+          {
+            "url": "https://www.youtube.com/watch?v=pJS4HWEgfP4",
+            "t": "05:00"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=pJS4HWEgfP4",
+            "t": "23:39"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=pJS4HWEgfP4",
+            "t": "34:46"
+          }
+        ],
+        "reading": "Gestures about 17.2 times per minute of speaking time",
+        "confidence": 94,
+        "confidence_basis": "id_hit=0.88, coverage=1.00, turns_used=41"
+      },
+      {
+        "id": "gesture_height_below_waist",
+        "value": 0.0,
+        "range": [
+          0.0,
+          0.0
+        ],
+        "turns_used": 0,
+        "evidence": [],
+        "reading": "0% of gestures below the waist (hips visible for 3% of gestures)",
+        "partial": true,
+        "coverage": 0.034,
+        "confidence": 47,
+        "confidence_basis": "id_hit=0.88, coverage=0.03, turns_used=0"
+      },
+      {
+        "id": "gesture_height_navel",
+        "value": 0.786,
+        "range": [
+          0.786,
+          0.786
+        ],
+        "turns_used": 0,
+        "evidence": [
+          {
+            "url": "https://www.youtube.com/watch?v=pJS4HWEgfP4",
+            "t": "15:02"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=pJS4HWEgfP4",
+            "t": "29:27"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=pJS4HWEgfP4",
+            "t": "34:29"
+          }
+        ],
+        "reading": "79% of gestures at navel height (hips visible for 3% of gestures)",
+        "partial": true,
+        "coverage": 0.034,
+        "confidence": 47,
+        "confidence_basis": "id_hit=0.88, coverage=0.03, turns_used=0"
+      },
+      {
+        "id": "gesture_height_chest_or_above",
+        "value": 0.214,
+        "range": [
+          0.214,
+          0.214
+        ],
+        "turns_used": 0,
+        "evidence": [
+          {
+            "url": "https://www.youtube.com/watch?v=pJS4HWEgfP4",
+            "t": "08:29"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=pJS4HWEgfP4",
+            "t": "26:49"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=pJS4HWEgfP4",
+            "t": "34:28"
+          }
+        ],
+        "reading": "21% of gestures at chest height or above (hips visible for 3% of gestures)",
+        "partial": true,
+        "coverage": 0.034,
+        "confidence": 47,
+        "confidence_basis": "id_hit=0.88, coverage=0.03, turns_used=0"
+      },
+      {
+        "id": "speaking_pace_wpm",
+        "value": 222.8,
+        "range": [
+          203.852,
+          248.889
+        ],
+        "turns_used": 73,
+        "evidence": [
+          {
+            "url": "https://www.youtube.com/watch?v=pJS4HWEgfP4",
+            "t": "12:12"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=pJS4HWEgfP4",
+            "t": "13:27"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=pJS4HWEgfP4",
+            "t": "15:02"
+          }
+        ],
+        "reading": "Speaks at about 223 words per minute",
+        "confidence": 94,
+        "confidence_basis": "id_hit=0.88, coverage=1.00, turns_used=73"
+      },
+      {
+        "id": "pause_length_avg_s",
+        "value": 0.55,
+        "range": [
+          0.35,
+          0.64
+        ],
+        "turns_used": 93,
+        "evidence": [
+          {
+            "url": "https://www.youtube.com/watch?v=pJS4HWEgfP4",
+            "t": "06:14"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=pJS4HWEgfP4",
+            "t": "11:21"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=pJS4HWEgfP4",
+            "t": "15:43"
+          }
+        ],
+        "reading": "Pauses between words average 0.6 seconds",
+        "confidence": 94,
+        "confidence_basis": "id_hit=0.88, coverage=1.00, turns_used=93"
+      },
+      {
+        "id": "smile_type_eye_engaged",
+        "value": 0.5,
+        "range": [
+          0.667,
+          0.667
+        ],
+        "turns_used": 1,
+        "evidence": [
+          {
+            "url": "https://www.youtube.com/watch?v=pJS4HWEgfP4",
+            "t": "18:31"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=pJS4HWEgfP4",
+            "t": "23:45"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=l3BIlpFGY1w",
+            "t": "06:52"
+          }
+        ],
+        "reading": "AU6 + AU12 eye-engaged movement in 50% of 14 AU12 smile frames",
+        "confidence": 71,
+        "confidence_basis": "id_hit=0.88, coverage=1.00, turns_used=1"
+      },
+      {
+        "id": "smile_type_mouth_only",
+        "value": 0.5,
+        "range": [
+          0.333,
+          0.333
+        ],
+        "turns_used": 1,
+        "evidence": [
+          {
+            "url": "https://www.youtube.com/watch?v=pJS4HWEgfP4",
+            "t": "00:24"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=pJS4HWEgfP4",
+            "t": "36:25"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=l3BIlpFGY1w",
+            "t": "06:00"
+          }
+        ],
+        "reading": "AU12 mouth-only movement in 50% of 14 AU12 smile frames",
+        "confidence": 71,
+        "confidence_basis": "id_hit=0.88, coverage=1.00, turns_used=1"
+      }
+    ],
+    "confidence": 57,
+    "topic_congruence": [
+      {
+        "topic": "team_and_hiring",
+        "metric": "gesture_rate",
+        "change": -0.08,
+        "turns": 9
+      },
+      {
+        "topic": "growth_and_market",
+        "metric": "gesture_rate",
+        "change": -0.04,
+        "turns": 14
+      },
+      {
+        "topic": "pricing_and_money",
+        "metric": "gesture_rate",
+        "change": 0.01,
+        "turns": 13
+      },
+      {
+        "topic": "ai_and_tech",
+        "metric": "gesture_rate",
+        "change": 0.12,
+        "turns": 3
+      }
+    ],
+    "context_metadata": {
+      "videos_attempted": 3,
+      "videos_included": 2,
+      "videos_skipped_uncertain_identity": 1,
+      "roles_included": [
+        "guest"
+      ],
+      "note": "Panel video (video_1) skipped under Rule 5 (no speaker reached median cosine >= 0.38)."
+    }
+  }
+}

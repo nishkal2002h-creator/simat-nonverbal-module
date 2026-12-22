@@ -1,0 +1,19 @@
+﻿# Rule 4 (GDPR / EU AI Act) & GitHub limits: never commit raw video, audio, or face images
+*.mp4
+*.mkv
+*.mov
+*.wav
+*.mp3
+*.jpg
+*.jpeg
+*.png
+*_frames.json
+
+# Environment & caches
+venv/
+__pycache__/
+*.pyc
+.env
+.vscode/
+test.pyproj
+signal_log.csv
