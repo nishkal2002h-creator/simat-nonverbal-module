@@ -1,0 +1,6 @@
+clip_id,video_title,role,url,start_s,end_s,start_mmss,end_mmss,human_on_screen_s,human_wrong_person_s,human_gestures,human_eye_smiles,human_mouth_smiles,notes
+clip_1,Paradigm Podcast S2E3,guest,https://www.youtube.com/watch?v=pJS4HWEgfP4,846.4,901.0,14:06,15:01,55,0,34,2,2,Manual label
+clip_2,Paradigm Podcast S2E3,guest,https://www.youtube.com/watch?v=pJS4HWEgfP4,624.4,662.2,10:24,11:02,38,0,21,0,0,Manual label
+clip_3,UAE Business Resilience (Dubai Eye 103.8),guest,https://www.youtube.com/watch?v=l3BIlpFGY1w,147.3,163.7,02:27,02:43,16,0,2,0,0,Mic partially blocks lower face
+clip_4,UAE Business Resilience (Dubai Eye 103.8),guest,https://www.youtube.com/watch?v=l3BIlpFGY1w,128.9,145.2,02:08,02:25,16,0,0,0,0,Mic partially blocks lower face
+clip_5,The Tech Innovation Forum 2026 Recap,host,https://www.youtube.com/watch?v=4Wr13mDbh7A,78.8,95.1,01:18,01:35,16,0,8,0,0,Stage host clip

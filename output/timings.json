@@ -1,31 +1,20 @@
 [
   {
-    "title": "Navigating SMEs through Times of Uncertainty (Capital Club Panel)",
-    "url": "https://www.youtube.com/watch?v=VdtVQMEV7Lw",
-    "device": "cuda",
-    "ffmpeg_wav_s": 2.47,
-    "whisper_s": 81.49,
-    "diarize_s": 169.37,
-    "speaker_id_s": 46.03
-  },
-  {
     "title": "Paradigm Podcast S2E3",
     "url": "https://www.youtube.com/watch?v=pJS4HWEgfP4",
-    "device": "cuda",
-    "ffmpeg_wav_s": 1.84,
-    "whisper_s": 112.51,
-    "diarize_s": 85.54,
-    "speaker_id_s": 4.39,
-    "holistic_and_au_s": 2037.85
+    "role": "guest",
+    "device": "cuda"
   },
   {
     "title": "UAE Business Resilience (Dubai Eye 103.8)",
     "url": "https://www.youtube.com/watch?v=l3BIlpFGY1w",
-    "device": "cuda",
-    "ffmpeg_wav_s": 0.87,
-    "whisper_s": 28.36,
-    "diarize_s": 21.06,
-    "speaker_id_s": 6.65,
-    "holistic_and_au_s": 657.56
+    "role": "guest",
+    "device": "cuda"
+  },
+  {
+    "title": "The Tech Innovation Forum 2026 Recap",
+    "url": "https://www.youtube.com/watch?v=4Wr13mDbh7A",
+    "role": "host",
+    "device": "cuda"
   }
 ]

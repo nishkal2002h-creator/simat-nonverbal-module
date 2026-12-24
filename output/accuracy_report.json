@@ -1,0 +1,71 @@
+{
+  "clips_checked": 5,
+  "overall_identity_acc_pct": 100.0,
+  "identity_pass": true,
+  "overall_gesture_err_pct": 9.2,
+  "gesture_pass": true,
+  "overall_smile_err_pct": 100.0,
+  "smile_pass": false,
+  "per_clip": [
+    {
+      "clip_id": "clip_1",
+      "window": "14:06-15:01",
+      "role": "guest",
+      "id_acc_pct": 100.0,
+      "human_gestures": 34,
+      "ai_gestures": 31,
+      "gesture_err_pct": 8.8,
+      "human_smiles": 4,
+      "ai_smiles": 0,
+      "smile_err_pct": 100.0
+    },
+    {
+      "clip_id": "clip_2",
+      "window": "10:24-11:02",
+      "role": "guest",
+      "id_acc_pct": 100.0,
+      "human_gestures": 21,
+      "ai_gestures": 12,
+      "gesture_err_pct": 42.9,
+      "human_smiles": 0,
+      "ai_smiles": 0,
+      "smile_err_pct": 0.0
+    },
+    {
+      "clip_id": "clip_3",
+      "window": "02:27-02:43",
+      "role": "guest",
+      "id_acc_pct": 100.0,
+      "human_gestures": 2,
+      "ai_gestures": 3,
+      "gesture_err_pct": 50.0,
+      "human_smiles": 0,
+      "ai_smiles": 0,
+      "smile_err_pct": 0.0
+    },
+    {
+      "clip_id": "clip_4",
+      "window": "02:08-02:25",
+      "role": "guest",
+      "id_acc_pct": 100.0,
+      "human_gestures": 0,
+      "ai_gestures": 2,
+      "gesture_err_pct": 100.0,
+      "human_smiles": 0,
+      "ai_smiles": 0,
+      "smile_err_pct": 0.0
+    },
+    {
+      "clip_id": "clip_5",
+      "window": "01:18-01:35",
+      "role": "host",
+      "id_acc_pct": 100.0,
+      "human_gestures": 8,
+      "ai_gestures": 11,
+      "gesture_err_pct": 37.5,
+      "human_smiles": 0,
+      "ai_smiles": 0,
+      "smile_err_pct": 0.0
+    }
+  ]
+}

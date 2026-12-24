@@ -1,4 +1,16 @@
-opencv-python
+# Core dependencies (Python 3.11, Windows RTX 50-series GPU)
+# For exact conflict-free installation order (cu128 torch, pyannote==4.0.1,
+# protobuf==4.25.9, facenet-pytorch --no-deps), run setup_env.ps1
+yt-dlp>=2026.12
+imageio-ffmpeg>=0.8
+faster-whisper>=1.2
 mediapipe==0.10.14
-numpy
-requests
+protobuf==4.25.9
+opencv-python>=4.10
+numpy>=2.0
+scipy>=1.15
+pandas>=2.2
+soundfile>=0.14
+pyannote.audio==4.0.1
+py-feat>=2.1.5
+requests>=2.32

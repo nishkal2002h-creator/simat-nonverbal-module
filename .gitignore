@@ -1,4 +1,4 @@
-﻿# Rule 4 (GDPR / EU AI Act) & GitHub limits: never commit raw video, audio, or face images
+﻿# Rule 4 (GDPR / EU AI Act) & GitHub limits: never commit raw video, audio, face images, or intermediate frame caches
 *.mp4
 *.mkv
 *.mov
@@ -8,6 +8,8 @@
 *.jpeg
 *.png
 *_frames.json
+output/eval_features.json
+output/detected_events_for_eval.json
 
 # Environment & caches
 venv/
