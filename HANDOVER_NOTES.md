@@ -10,11 +10,11 @@
 
 | Clip | Window (60s) | Role | Wrist Vis | ID Precision | Gestures (AI / Human, Err) | Smiles (AI / Human) |
 |---|---|---|---:|---:|---:|---:|
-| `clip_1` | Paradigm `09:55-10:55` | guest | 25% | 100.0% (59s) | 13 / 55 (76.4%, cropped) | 0 / 0 |
-| `clip_2` | Paradigm `16:55-17:55` | guest | 47% | 100.0% (54s) | 23 / 27 (14.8%) | 0 / 0 |
-| `clip_3` | Paradigm `32:25-33:25` | guest | 100% | 100.0% (57s) | 39 / 33 (18.2%) | 1 / 0 (FP) |
+| `clip_1` | Paradigm `09:55-10:55` | guest | 25% | 100.0% (60s) | 13 / 55 (76.4%, cropped) | 0 / 0 |
+| `clip_2` | Paradigm `16:55-17:55` | guest | 47% | 100.0% (57s) | 23 / 27 (14.8%) | 0 / 0 |
+| `clip_3` | Paradigm `32:25-33:25` | guest | 100% | 100.0% (58s) | 39 / 33 (18.2%) | 1 / 0 (FP) |
 | `clip_4` | Dubai Eye `03:33-04:33` | guest | 99% | 95.0% (60s, 3s excess) | 52 / 57 (8.8%) | 2 / 0 (mic FP) |
-| `clip_5` | Tech Forum `00:28-01:28` | host | 100% | 100.0% (38s; 15s cutaway filtered) | 26 / 18 (44.4%) | 3 / 4 (25% err, 75% recall) |
+| `clip_5` | Tech Forum `00:28-01:28` | host | 100% | 100.0% (39s; 15s cutaway filtered) | 26 / 18 (44.4%) | 3 / 4 (25% err, 75% recall) |
 | **Overall** | **300s (5.0 min)** | **mixed** | - | **98.9% [PASS]** | **153 / 190 (19.5% pooled) [PASS]** | **6 / 4 (50% pooled; 3/4 on clip_5)** |
 
 ### Key Refinements Made for Final Sign-Off
