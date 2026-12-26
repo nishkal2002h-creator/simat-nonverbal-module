@@ -8,68 +8,68 @@
     "metrics": [
       {
         "id": "gesture_rate_per_min",
-        "value": 46.62,
+        "value": 42.94,
         "range": [
-          37.203,
-          58.955
+          37.341,
+          49.543
         ],
         "turns_used": 48,
         "evidence": [
+          {
+            "url": "https://www.youtube.com/watch?v=l3BIlpFGY1w",
+            "t": "06:37"
+          },
           {
             "url": "https://www.youtube.com/watch?v=pJS4HWEgfP4",
             "t": "08:10"
           },
           {
             "url": "https://www.youtube.com/watch?v=pJS4HWEgfP4",
-            "t": "22:15"
-          },
-          {
-            "url": "https://www.youtube.com/watch?v=pJS4HWEgfP4",
-            "t": "28:08"
+            "t": "20:41"
           }
         ],
-        "reading": "Gestures about 46.6 times per minute of speaking time",
+        "reading": "Gestures about 42.9 times per minute of speaking time",
         "range_basis": "iqr_25_75",
         "confidence": 97,
         "confidence_basis": "0.45*id(0.937) + 0.30*cov(1.000) + 0.25*sample(1.00)"
       },
       {
         "id": "gesture_height_below_waist",
-        "value": 0.023,
+        "value": 0.015,
         "range": [
           0.0,
           0.0
         ],
-        "turns_used": 32,
+        "turns_used": 29,
         "evidence": [
           {
             "url": "https://www.youtube.com/watch?v=4Wr13mDbh7A",
             "t": "06:50"
           },
           {
-            "url": "https://www.youtube.com/watch?v=4Wr13mDbh7A",
-            "t": "20:54"
+            "url": "https://www.youtube.com/watch?v=pJS4HWEgfP4",
+            "t": "20:40"
           },
           {
             "url": "https://www.youtube.com/watch?v=4Wr13mDbh7A",
             "t": "21:18"
           }
         ],
-        "reading": "2% of gestures below the waist (hips visible for 17% of gestures)",
+        "reading": "1% of gestures below the waist (hips visible for 15% of gestures)",
         "partial": true,
-        "coverage": 0.168,
+        "coverage": 0.154,
         "range_basis": "iqr_25_75",
         "confidence": 72,
-        "confidence_basis": "0.45*id(0.937) + 0.30*cov(0.168) + 0.25*sample(1.00)"
+        "confidence_basis": "0.45*id(0.937) + 0.30*cov(0.154) + 0.25*sample(1.00)"
       },
       {
         "id": "gesture_height_navel",
-        "value": 0.308,
+        "value": 0.304,
         "range": [
           0.0,
-          0.667
+          0.5
         ],
-        "turns_used": 32,
+        "turns_used": 29,
         "evidence": [
           {
             "url": "https://www.youtube.com/watch?v=pJS4HWEgfP4",
@@ -77,48 +77,48 @@
           },
           {
             "url": "https://www.youtube.com/watch?v=pJS4HWEgfP4",
-            "t": "20:15"
+            "t": "20:42"
           },
           {
             "url": "https://www.youtube.com/watch?v=pJS4HWEgfP4",
             "t": "35:38"
           }
         ],
-        "reading": "31% of gestures at navel height (hips visible for 17% of gestures)",
+        "reading": "30% of gestures at navel height (hips visible for 15% of gestures)",
         "partial": true,
-        "coverage": 0.168,
+        "coverage": 0.154,
         "range_basis": "iqr_25_75",
         "confidence": 72,
-        "confidence_basis": "0.45*id(0.937) + 0.30*cov(0.168) + 0.25*sample(1.00)"
+        "confidence_basis": "0.45*id(0.937) + 0.30*cov(0.154) + 0.25*sample(1.00)"
       },
       {
         "id": "gesture_height_chest_or_above",
-        "value": 0.67,
+        "value": 0.681,
         "range": [
-          0.333,
+          0.5,
           1.0
         ],
-        "turns_used": 32,
+        "turns_used": 29,
         "evidence": [
           {
             "url": "https://www.youtube.com/watch?v=4Wr13mDbh7A",
-            "t": "00:29"
+            "t": "00:30"
           },
           {
             "url": "https://www.youtube.com/watch?v=4Wr13mDbh7A",
-            "t": "15:33"
+            "t": "15:28"
           },
           {
             "url": "https://www.youtube.com/watch?v=pJS4HWEgfP4",
-            "t": "34:29"
+            "t": "34:28"
           }
         ],
-        "reading": "67% of gestures at chest height or above (hips visible for 17% of gestures)",
+        "reading": "68% of gestures at chest height or above (hips visible for 15% of gestures)",
         "partial": true,
-        "coverage": 0.168,
+        "coverage": 0.154,
         "range_basis": "iqr_25_75",
         "confidence": 72,
-        "confidence_basis": "0.45*id(0.937) + 0.30*cov(0.168) + 0.25*sample(1.00)"
+        "confidence_basis": "0.45*id(0.937) + 0.30*cov(0.154) + 0.25*sample(1.00)"
       },
       {
         "id": "speaking_pace_wpm",
@@ -234,32 +234,6 @@
       }
     ],
     "confidence": 70,
-    "topic_congruence": [
-      {
-        "topic": "team_and_hiring",
-        "metric": "gesture_rate",
-        "change": 0.18,
-        "turns": 10
-      },
-      {
-        "topic": "growth_and_market",
-        "metric": "gesture_rate",
-        "change": 0.08,
-        "turns": 16
-      },
-      {
-        "topic": "pricing_and_money",
-        "metric": "gesture_rate",
-        "change": 0.12,
-        "turns": 15
-      },
-      {
-        "topic": "ai_and_tech",
-        "metric": "gesture_rate",
-        "change": 0.19,
-        "turns": 4
-      }
-    ],
     "context_summary": {
       "videos_attempted": 3,
       "videos_included": 3,
@@ -268,7 +242,7 @@
         "guest": {
           "minutes_analysed": 24.2,
           "sources": 2,
-          "gesture_rate_per_min": 46.85,
+          "gesture_rate_per_min": 43.11,
           "speaking_pace_wpm": 222.8,
           "smile_events": 60,
           "smile_eye_engaged_share": 0.367
@@ -276,15 +250,15 @@
         "host": {
           "minutes_analysed": 3.1,
           "sources": 1,
-          "gesture_rate_per_min": 40.48,
+          "gesture_rate_per_min": 38.35,
           "speaking_pace_wpm": 160.8,
           "smile_events": 22,
           "smile_eye_engaged_share": 0.682
         }
       },
       "parameters_used": {
-        "gesture_speed": 0.4,
-        "gesture_min_dur": 0.15,
+        "gesture_speed": 0.2,
+        "gesture_min_dur": 0.1,
         "gesture_merge_gap": 0.3,
         "chest_frac": 0.4,
         "pause_min": 0.25,
